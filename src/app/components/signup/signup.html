@@ -1,0 +1,13 @@
+<div class="signup-container">
+    <div class="signup-card">
+        <div class="signup-header">
+            <i class="pi pi-user-plus signup-icon"></i>
+            <div class="signup-title">Create an Account</div>
+            <span class="signup-subtitle">Already have an account?</span>
+            <a class="login-link" (click)="navigateToLogin()">Log in here</a>
+        </div>
+
+        <app-dynamic-form [config]="signupConfig" (formSubmit)="handleSignup($event)">
+        </app-dynamic-form>
+    </div>
+</div>

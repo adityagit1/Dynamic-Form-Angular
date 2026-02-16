@@ -1,0 +1,70 @@
+/* Signup Layout */
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--surface-ground);
+}
+
+.signup-card {
+    width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+    .signup-card {
+        width: 66.666667%;
+        /* w-8 */
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .signup-card {
+        width: 50%;
+        /* w-6 */
+    }
+}
+
+.signup-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    /* mb-5 */
+}
+
+.signup-icon {
+    font-size: 3rem;
+    /* text-5xl */
+    color: var(--blue-500);
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.signup-title {
+    color: var(--text-color);
+    /* text-900 */
+    font-size: 1.75rem;
+    /* text-3xl */
+    font-weight: 500;
+    /* font-medium */
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.signup-subtitle {
+    color: var(--text-color-secondary);
+    /* text-600 */
+    font-weight: 500;
+    /* font-medium */
+    line-height: 1.5;
+    /* line-height-3 */
+}
+
+.login-link {
+    font-weight: 500;
+    /* font-medium */
+    text-decoration: none;
+    margin-left: 0.5rem;
+    /* ml-2 */
+    color: var(--blue-500);
+    cursor: pointer;
+}

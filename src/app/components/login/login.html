@@ -1,0 +1,22 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="login-header">
+      <i class="pi pi-lock login-icon"></i>
+      <div class="login-title">Welcome Back</div>
+      <span class="login-subtitle">Don't have an account?</span>
+      <a class="signup-link" (click)="navigateToSignup()">Create today!</a>
+    </div>
+
+    <app-dynamic-form [config]="loginConfig" (formSubmit)="handleLogin($event)">
+    </app-dynamic-form>
+
+    <div class="dummy-data-container">
+      <p-button label="Fill Dummy Data" styleClass="p-button-secondary p-button-text"
+        (onClick)="patchForm()"></p-button>
+    </div>
+
+
+
+
+  </div>
+</div>

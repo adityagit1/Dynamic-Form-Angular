@@ -1,0 +1,76 @@
+/* Login Layout */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--surface-ground);
+}
+
+.login-card {
+    width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+    .login-card {
+        width: 41.666667%;
+        /* w-5 */
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .login-card {
+        width: 25%;
+        /* w-3 */
+    }
+}
+
+.login-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    /* mb-5 */
+}
+
+.login-icon {
+    font-size: 3rem;
+    /* text-5xl */
+    color: var(--blue-500);
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.login-title {
+    color: var(--text-color);
+    /* text-900 */
+    font-size: 1.75rem;
+    /* text-3xl */
+    font-weight: 500;
+    /* font-medium */
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.login-subtitle {
+    color: var(--text-color-secondary);
+    /* text-600 */
+    font-weight: 500;
+    /* font-medium */
+    line-height: 1.5;
+    /* line-height-3 */
+}
+
+.signup-link {
+    font-weight: 500;
+    /* font-medium */
+    text-decoration: none;
+    margin-left: 0.5rem;
+    /* ml-2 */
+    color: var(--blue-500);
+    cursor: pointer;
+}
+
+.dummy-data-container {
+    text-align: center;
+    margin-top: 1rem;
+    /* mt-3 */
+}

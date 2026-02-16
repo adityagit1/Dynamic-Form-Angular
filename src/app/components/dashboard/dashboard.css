@@ -1,0 +1,144 @@
+/* Stats Grid */
+.stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -0.5rem;
+    margin-left: -0.5rem;
+    margin-top: -0.5rem;
+}
+
+.stat-col {
+    padding: 0.5rem;
+    width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+    .stat-col {
+        width: 50%;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .stat-col {
+        width: 25%;
+    }
+}
+
+.stat-card {
+    background-color: var(--surface-card);
+    padding: 1rem;
+    /* p-3 */
+    border-radius: var(--border-radius);
+    /* border-round */
+    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    /* shadow-1 */
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.stat-title {
+    display: block;
+    color: var(--text-color-secondary);
+    /* text-500 */
+    font-weight: 500;
+    /* font-medium */
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.stat-value {
+    color: var(--text-color);
+    /* text-900 */
+    font-weight: 500;
+    /* font-medium */
+    font-size: 1.25rem;
+    /* text-xl */
+}
+
+.stat-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--border-radius);
+    /* border-round */
+    width: 3rem;
+    /* w-3rem */
+    height: 3rem;
+    /* h-3rem */
+}
+
+.stat-icon {
+    font-size: 1.25rem;
+    /* text-xl */
+}
+
+/* Color Variants */
+.bg-blue {
+    background-color: var(--blue-100);
+}
+
+.text-blue {
+    color: var(--blue-500);
+}
+
+.bg-orange {
+    background-color: var(--orange-100);
+}
+
+.text-orange {
+    color: var(--orange-500);
+}
+
+.bg-cyan {
+    background-color: var(--cyan-100);
+}
+
+.text-cyan {
+    color: var(--cyan-500);
+}
+
+.bg-purple {
+    background-color: var(--purple-100);
+}
+
+.text-purple {
+    color: var(--purple-500);
+}
+
+/* Activity Section */
+.activity-card {
+    background-color: var(--surface-card);
+    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    /* shadow-1 */
+    border-radius: var(--border-radius);
+    /* border-round */
+    padding: 1.5rem;
+    /* p-4 */
+    margin-top: 3rem;
+    /* mt-5 */
+}
+
+.activity-title {
+    font-size: 1.25rem;
+    /* text-xl */
+    font-weight: 500;
+    /* font-medium */
+    color: var(--text-color);
+    /* text-900 */
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
+
+.activity-empty {
+    font-weight: 500;
+    /* font-medium */
+    color: var(--text-color-secondary);
+    /* text-500 */
+    margin-bottom: 1rem;
+    /* mb-3 */
+}
